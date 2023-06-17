@@ -6,7 +6,7 @@ Q1 = 25% 지점 , Q2 = Median , Q3 = 75% 지점
 IQR = Q3 - Q1
 
 ## 예시(Kaggle. T1-1)
-'''python
+```python
 # 라이브러리 및 데이터 불러오기
 import pandas as pd
 import numpy as np
