@@ -11,3 +11,6 @@
 * https://blog.naver.com/sincere_cachi/223113456465
 * https://wikidocs.net/16034
 * https://blog.naver.com/ttddcc119/223060806503
+* https://blog.naver.com/nextlevel_life/223134201885
+* https://koosco.tistory.com/169
+* https://blog.naver.com/midong00guri/222927935674 스케일링 관련
