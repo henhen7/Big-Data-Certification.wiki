@@ -2,7 +2,7 @@
 * https://www.kaggle.com/datasets/agileteam/bigdatacertificationkr
 
 
-참고한 블로그
+내용 정리하면서 참고한 블로그
 * https://blog.naver.com/kiakass/222093300887
 * https://biology-statistics-programming.tistory.com/49
 * https://blog.naver.com/sincere_cachi/223113456465
