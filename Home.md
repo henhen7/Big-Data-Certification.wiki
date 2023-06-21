@@ -7,3 +7,4 @@
 * https://biology-statistics-programming.tistory.com/49
 * https://blog.naver.com/sincere_cachi/223113456465
 * https://wikidocs.net/16034
+* https://blog.naver.com/ttddcc119/223060806503
