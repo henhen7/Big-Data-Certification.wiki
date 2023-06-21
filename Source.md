@@ -1,4 +1,4 @@
-# 😶‍🌫️ 빅분기 실기 벼락치기 정리 😶‍🌫️
+# 😶‍🌫️ 빅분기 실기 벼락치기 😶‍🌫️
 
 ### 데이터, 자료 출처
 **Big Data Certification KR** - KIM TAE HEON, Teddy Lee, LimMyoungjin 님의 Kaggle 문서를 이용하여 학습했습니다!
