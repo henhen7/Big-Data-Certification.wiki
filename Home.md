@@ -1,1 +1,4 @@
 Big Data Certification KR - KIM TAE HEON, Teddy Lee, LimMyoungjin 님의 Kaggle 문서를 이용하여 학습했습니다! https://www.kaggle.com/datasets/agileteam/bigdatacertificationkr
+
+
+참고한 블로그: https://blog.naver.com/kiakass/222093300887
