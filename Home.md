@@ -24,8 +24,6 @@ print(help(pd.DataFrame.drop))
 
 ## sklearn
 import sklearn.preprocessing
-listbox = sklearn.preprocessing.__all__
-for item in listbox:
-	print(f"############### {item} ################")
-	print(help("sklearn.preprocessing." + item))
+print(sklearn.preprocessing.__all__)
+print(help(sklearn.preprocessing.MinMaxScaler))
 ```
