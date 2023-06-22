@@ -14,3 +14,18 @@
 * https://blog.naver.com/nextlevel_life/223134201885
 * https://koosco.tistory.com/169
 * https://blog.naver.com/midong00guri/222927935674 스케일링 관련
+
+### 정당한 컨닝페이퍼👍
+```python
+## pandas
+import pandas as pd
+print(dir(pd))
+print(help(pd.DataFrame.drop))
+
+##sklearn
+# import sklearn.preprocessing
+# listbox = sklearn.preprocessing.__all__
+# for item in listbox:
+# 	print(f"############### {item} ################")
+# 	print(help("sklearn.preprocessing." + item))
+```
