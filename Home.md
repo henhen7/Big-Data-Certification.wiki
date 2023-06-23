@@ -14,6 +14,8 @@
 * https://blog.naver.com/nextlevel_life/223134201885
 * https://koosco.tistory.com/169
 * https://blog.naver.com/midong00guri/222927935674 스케일링 관련
+* https://blog.naver.com/sasrspss/222689356275
+* https://wikidocs.net/106152 #3과목 통계기본
 
 ### 정당한 컨닝페이퍼👍
 ```python
